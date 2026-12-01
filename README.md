@@ -1,5 +1,4 @@
-# Marketing-Campaign-Analysis
-This project focused on evaluating marketing campaign outcomes through customer profiling, demographic segmentation, and purchasing pattern analysis. Explores how different customer groups respond to campaigns and examines product preferences across multiple shopping channels.
+A customer insights project built in Power BI to explore demographic characteristics, spending behaviour, and product preferences. Examines revenue distribution across product categories, shopping channel usage, and campaign response patterns across different customer groups.
 
 POWER BI 
 
